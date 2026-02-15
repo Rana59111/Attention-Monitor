@@ -1,0 +1,26 @@
+# --- SENSITIVE DATA (CRITICAL) ---
+# Do not upload your API key to GitHub
+.env
+
+# --- PYTHON ENVIRONMENT ---
+# Ignore the virtual environment and compiled code
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# --- AI MODELS & WEIGHTS ---
+# These files are large; let the user download them locally
+*.pt
+
+# --- SESSION OUTPUTS & REPORTS ---
+# These are generated per-session; do not upload personal logs
+Session_Logs.csv
+Attention_Graph.png
+Session_Data.csv
+
+# --- IDE & SYSTEM FILES ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
